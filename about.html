@@ -1,104 +1,536 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>من أنا    زكريا فيصل العزعزي</title>
-  <link rel="stylesheet" href="style.css" />
-  <script src="script.js" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>زكريا فيصل العزعزي - سيرة ذاتية احترافية | مبرمج يمني</title>
+  <meta name="description" content="السيرة الذاتية للمهندس زكريا فيصل العزعزي - مبرمج ومطور ويب من اليمن، خبرات وشهادات بتصميم عصري فاخر">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Tajawal', 'Segoe UI', sans-serif;
+      background: radial-gradient(circle at 10% 20%, #0b2b26, #0f3b3a, #1a4a4a);
+      min-height: 100vh;
+      padding: 2rem;
+      position: relative;
+    }
+
+    /* خلفية مزخرفة بسيطة */
+    body::before {
+      content: "⚡";
+      position: fixed;
+      bottom: 30px;
+      left: 30px;
+      font-size: 7rem;
+      opacity: 0.06;
+      z-index: 0;
+      pointer-events: none;
+      transform: rotate(-10deg);
+    }
+    body::after {
+      content: "</>";
+      position: fixed;
+      top: 20%;
+      right: 20px;
+      font-size: 5rem;
+      opacity: 0.05;
+      font-weight: bold;
+      pointer-events: none;
+    }
+
+    /* الحاوية الرئيسية - تصميم زجاجي أنيق */
+    .main-wrapper {
+      max-width: 1300px;
+      margin: 0 auto;
+      background: rgba(255, 255, 255, 0.96);
+      border-radius: 60px;
+      overflow: hidden;
+      box-shadow: 0 35px 70px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255,255,255,0.5);
+      backdrop-filter: blur(2px);
+      position: relative;
+      z-index: 3;
+      transition: all 0.3s;
+    }
+
+    /* قسم من أنا مع الصورة الإبداعية */
+    .about-section {
+      padding: 3rem 2rem 2rem 2rem;
+      background: linear-gradient(125deg, #ffffff 0%, #fef7e9 100%);
+      border-bottom: 1px solid #ffe0b5;
+    }
+
+    .about-container {
+      display: flex;
+      flex-direction: row-reverse;
+      align-items: center;
+      justify-content: center;
+      gap: 3rem;
+      max-width: 1150px;
+      margin: 0 auto;
+      flex-wrap: wrap;
+    }
+
+    /* صورة إبداعية مصغرة مع إطار فاخر */
+    .about-image {
+      position: relative;
+      flex: 0 0 260px;
+      text-align: center;
+    }
+
+    .about-image .img-frame {
+      position: relative;
+      display: inline-block;
+      border-radius: 45% 55% 40% 60% / 55% 45% 55% 45%;
+      background: linear-gradient(135deg, #ff9f43, #ff4757);
+      padding: 6px;
+      box-shadow: 0 20px 30px rgba(0,0,0,0.2);
+      transition: all 0.5s;
+      animation: floatFrame 4s ease-in-out infinite;
+    }
+
+    @keyframes floatFrame {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+      100% { transform: translateY(0px); }
+    }
+
+    .about-image img {
+      width: 100%;
+      max-width: 240px;
+      height: auto;
+      border-radius: 42% 58% 38% 62% / 52% 45% 55% 48%;
+      display: block;
+      object-fit: cover;
+      border: 3px solid white;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      transition: transform 0.4s;
+    }
+
+    .about-image img:hover {
+      transform: scale(1.02) rotate(1deg);
+    }
+
+    .about-image .creative-badge {
+      position: absolute;
+      bottom: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: linear-gradient(95deg, #ff4757, #ff9f43);
+      color: white;
+      padding: 0.3rem 1rem;
+      border-radius: 40px;
+      font-size: 0.75rem;
+      font-weight: bold;
+      white-space: nowrap;
+      box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+      backdrop-filter: blur(4px);
+    }
+
+    .about-content {
+      flex: 1;
+    }
+
+    .about-content h2 {
+      font-size: 2.5rem;
+      background: linear-gradient(145deg, #ff4757, #f39c12);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      margin-bottom: 1rem;
+      border-right: 5px solid #ff9f43;
+      padding-right: 1rem;
+      display: inline-block;
+    }
+
+    .about-content p {
+      font-size: 1.1rem;
+      color: #2c3e50;
+      line-height: 1.75;
+      margin-top: 1rem;
+    }
+
+    .yemen-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: linear-gradient(115deg, #ff4757, #ff9f43);
+      padding: 0.5rem 1.6rem;
+      border-radius: 60px;
+      color: white;
+      font-weight: bold;
+      margin-top: 1rem;
+      font-size: 0.95rem;
+      box-shadow: 0 6px 14px rgba(255, 71, 87, 0.3);
+    }
+
+    /* قسم السيرة الذاتية - تنسيق جذاب */
+    .resume-section {
+      padding: 3rem 2rem;
+      background: #fffaf2;
+    }
+
+    .section-title {
+      font-size: 2.3rem;
+      text-align: center;
+      font-weight: 800;
+      background: linear-gradient(135deg, #2c3e50, #e67e22);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      margin-bottom: 2rem;
+      position: relative;
+    }
+
+    .section-title:after {
+      content: '';
+      position: absolute;
+      bottom: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80px;
+      height: 4px;
+      background: linear-gradient(90deg, #ff9f43, #ff4757);
+      border-radius: 4px;
+    }
+
+    /* Timeline احترافي مع أيقونات نابضة */
+    .timeline {
+      position: relative;
+      max-width: 1000px;
+      margin: 2rem auto;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      right: 22px;
+      top: 15px;
+      bottom: 15px;
+      width: 4px;
+      background: linear-gradient(180deg, #ff9f43, #ff4757, #f1c40f);
+      border-radius: 4px;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 2.5rem;
+      margin-right: 60px;
+      opacity: 0;
+      transform: translateX(30px);
+      transition: all 0.7s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+    }
+
+    .timeline-item.in-view {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .timeline-icon {
+      position: absolute;
+      right: -50px;
+      top: 0;
+      width: 50px;
+      height: 50px;
+      background: linear-gradient(145deg, #ff9f43, #ff4757);
+      border-radius: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.5rem;
+      box-shadow: 0 8px 18px rgba(255, 71, 87, 0.4);
+      z-index: 2;
+      transition: 0.3s;
+    }
+
+    .timeline-item:hover .timeline-icon {
+      transform: scale(1.08) rotate(5deg);
+      background: linear-gradient(145deg, #ff4757, #ff9f43);
+    }
+
+    .timeline-content {
+      background: white;
+      padding: 1.2rem 1.8rem;
+      border-radius: 28px;
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.05);
+      transition: all 0.3s;
+      border-right: 5px solid #ff9f43;
+    }
+
+    .timeline-content:hover {
+      transform: translateX(-5px);
+      background: #fffdf9;
+      border-right-color: #ff4757;
+      box-shadow: 0 20px 35px rgba(0, 0, 0, 0.1);
+    }
+
+    .timeline-content h3 {
+      font-size: 1.4rem;
+      color: #1e272e;
+      font-weight: 800;
+      margin-bottom: 0.4rem;
+    }
+
+    .timeline-content .date {
+      display: inline-block;
+      background: #ff9f43;
+      color: white;
+      padding: 0.2rem 1rem;
+      border-radius: 30px;
+      font-size: 0.75rem;
+      margin-bottom: 0.6rem;
+    }
+
+    /* شهادات - ايقونات جذابة */
+    .certificates {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+      max-width: 1100px;
+      margin: 2rem auto;
+    }
+
+    .certificate-item {
+      background: #ffffff;
+      padding: 1.8rem 1rem;
+      border-radius: 45px;
+      text-align: center;
+      transition: all 0.4s;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+      border: 1px solid rgba(255, 159, 67, 0.3);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .certificate-item i {
+      font-size: 2.8rem;
+      background: linear-gradient(145deg, #ff4757, #ff9f43);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      margin-bottom: 0.8rem;
+      display: inline-block;
+      transition: 0.3s;
+    }
+
+    .certificate-item h4 {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: #2c3e50;
+    }
+
+    .certificate-item p {
+      color: #e67e22;
+      font-weight: 500;
+    }
+
+    .certificate-item:hover {
+      transform: translateY(-8px);
+      background: linear-gradient(145deg, #fffaf0, #ffffff);
+      box-shadow: 0 20px 35px rgba(255, 71, 87, 0.2);
+      border-color: #ff4757;
+    }
+
+    .certificate-item:hover i {
+      transform: scale(1.1);
+    }
+
+    /* زر العودة */
+    .download-cv {
+      text-align: center;
+      margin: 2.5rem 0 0.5rem;
+    }
+
+    .btn-cv {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: linear-gradient(135deg, #ff4757, #ff9f43);
+      color: white;
+      padding: 0.8rem 2rem;
+      border-radius: 60px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.1rem;
+      transition: all 0.3s;
+      box-shadow: 0 8px 20px rgba(255, 71, 87, 0.4);
+    }
+
+    .btn-cv:hover {
+      transform: scale(1.03);
+      background: linear-gradient(135deg, #e8413f, #f39c12);
+      letter-spacing: 0.5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: #1e2f32;
+      color: #f0e2c5;
+      font-size: 0.85rem;
+    }
+
+    /* استجابة */
+    @media (max-width: 780px) {
+      body { padding: 1rem; }
+      .about-container { flex-direction: column; text-align: center; }
+      .about-content h2 { border-right: none; text-align: center; display: block; }
+      .timeline::before { right: 15px; }
+      .timeline-item { margin-right: 45px; }
+      .timeline-icon { width: 42px; height: 42px; right: -42px; font-size: 1.2rem; }
+      .about-image { flex: 0 0 200px; }
+      .about-image img { max-width: 180px; }
+    }
+  </style>
 </head>
 <body>
 
-<section id="about" class="about-section">
-  <div class="about-container">
-    <div class="about-image">
-      <img id="about-img" src="2.jpg" alt=" زكريا فيصل العزعزي " />
-    </div>
-    <section id="resume" class="resume-section">
-  <h2 class="section-title">السيرة الذاتية</h2>
-  <div class="timeline">
-    <div class="timeline-item">
-      <div class="timeline-icon"><i class="fas fa-briefcase"></i></div>
-      <div class="timeline-content">
-        <h3>مبرمج واجهات  + تصميم مواقع </h3>
-        <span class="date">2024 - </span>
-        <p>أعمل على تطوير مواقع تفاعلية باستخدام HTML, CSS, JavaScript، برمجة تطبيقات بواسطة Flutter.</p>
+<div class="main-wrapper">
+  <div class="about-resume-container">
+    
+    <!-- قسم من أنا مع صورة مصغرة إبداعية -->
+    <section class="about-section">
+      <div class="about-container">
+        <div class="about-image" data-aos="fade-left">
+          <div class="img-frame">
+            <img id="profileImg" src="2.jpeg" alt="زكريا فيصل العزعزي - مهندس تقني" 
+                 onerror="this.onerror=null; this.src='https://placehold.co/400x400/ff9f43/white?text=Zakaria';">
+          </div>
+          <div class="creative-badge">
+            <i class="fas fa-code"></i> Full Stack مبتكر
+          </div>
+        </div>
+        <div class="about-content" data-aos="fade-right">
+          <h2>🇾🇪 زكريا فيصل العزعزي</h2>
+          <p>
+            مهندس تقنية معلومات ، مطور ويب Front-end ومصمم تطبيقات Flutter من <strong>اليمن - إب</strong>.  
+            أمتلك حس إبداعي في تحويل الأفكار إلى واجهات رقمية سلسة، خبرة في HTML5، CSS3، JavaScript، وأطر العمل الحديثة.
+          </p>
+          <p>
+            شغوف ببناء تجارب مستخدم مميزة وحلول تقنية مبتكرة، وأسعى لنشر المعرفة البرمجية في المجتمع العربي.
+          </p>
+          <div class="yemen-badge">
+            <i class="fas fa-map-marker-alt"></i> اليمن · إب
+            <i class="fas fa-laptop-code"></i>
+          </div>
+        </div>
       </div>
-    </div>
+    </section>
 
-
-
-    <div class="timeline-item">
-      <div class="timeline-icon"><i class="fas fa-code"></i></div>
-      <div class="timeline-content">
-        <h3>مشاريع حرة (Freelance)</h3>
-        <span class="date">2024 - 2025</span>
-        <p>قيد العمل .</p>
+    <!-- السيرة الذاتية مع timeline جذاب وألوان منسقة -->
+    <section class="resume-section">
+      <h2 class="section-title">🏆 مسيرتي المهنية</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-icon"><i class="fas fa-laptop-code"></i></div>
+          <div class="timeline-content">
+            <h3>مطور واجهات أمامية / Frontend</h3>
+            <span class="date">2024 - حتى الآن</span>
+            <p>بناء تطبيقات ومواقع تفاعلية باستخدام HTML5, CSS3, JavaScript، تحسين تجربة المستخدم وتصميم responsive.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-icon"><i class="fas fa-bezier-curve"></i></div>
+          <div class="timeline-content">
+            <h3>مشاريع فريلانس - تصميم ويب</h3>
+            <span class="date">2024 - 2025</span>
+            <p>إنجاز أكثر من 10 مشاريع محلية وعربية، تطوير متاجر إلكترونية وموفات شخصية بجودة احترافية.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="timeline-content">
+            <h3>بكالوريوس تقنية معلومات</h3>
+            <span class="date">2025 - 2026</span>
+            <p>جامعة العلوم والتكنولوجيا - تخصص تقنية معلومات، مع مشاريع في الأمن السيبراني وتطوير التطبيقات.</p>
+          </div>
+        </div>
       </div>
-    </div>
 
-    <div class="timeline-item">
-      <div class="timeline-icon"><i class="fas fa-graduation-cap"></i></div>
-      <div class="timeline-content">
-        <h3>بكالوريوس تقنية معلومات </h3>
-        <span class="date">2026 - 2025</span>
-        <p>جامعة العلوم والتكنلوجيا - تخصص تقنية معلومات .</p>
+      <h2 class="section-title" style="margin-top: 1rem;">📜 الشهادات والجوائز</h2>
+      <div class="certificates">
+        <div class="certificate-item">
+          <i class="fas fa-certificate"></i>
+          <h4>ICDL الدولية</h4>
+          <p>معهد العلوم - 2024</p>
+        </div>
+        <div class="certificate-item">
+          <i class="fab fa-html5"></i>
+          <h4>تطوير واجهات متقدم</h4>
+          <p>HTML, CSS, JS</p>
+          <p style="font-size:0.8rem;">2024-2025</p>
+        </div>
+        <div class="certificate-item">
+          <i class="fas fa-language"></i>
+          <h4>دورات English</h4>
+          <p>7 مستويات متقدمة</p>
+          <p>2025-2026</p>
+        </div>
+        <div class="certificate-item">
+          <i class="fab fa-flutter"></i>
+          <h4>تطوير Flutter</h4>
+          <p>أكاديمية رواد التقنية</p>
+          <p>2025</p>
+        </div>
       </div>
-    </div>
-  </div>
-  
 
-<h2 class="section-title">الشهادات والدورات</h2>
-<div class="certificates">
-  <div class="certificate-item">
-    <i class="fas fa-certificate"></i>
-    <h4> الرخصه الدولية لقيادة الحاسوب</h4>
-    <h4>    </h4>
-    <p>معهد العلوم </p>
+      <div class="download-cv">
+        <a href="index.html" class="btn-cv">
+          <i class="fas fa-arrow-right"></i> الصفحة الرئيسية
+          <i class="fas fa-home"></i>
+        </a>
+      </div>
+    </section>
   </div>
-  <div class="certificate-item">
-    <i class="fas fa-laptop-code"></i>
-    <h4>تصميم واجهات  </h4>
-    <h4><h4>HTML, CSS, JavaScript</h4>   </h4>
-    <p>2025- 2024</p>
-  </div>
-  <div class="certificate-item">
-    <i class="fas fa-code-branch"></i>
-    <h4> 7 دورات English </h4>
-    <p>2026- 2025</p>
-  </div>
+  <footer>
+    <p><i class="fas fa-crown"></i> زكريا فيصل العزعزي - مبرمج ومطور ويب يمني <i class="fas fa-heart" style="color:#ff9f43;"></i> | جميع الحقوق محفوظة © 2026</p>
+    <p>📍 اليمن - إب |  <i class="fas fa-code"></i> إبداع رقمي بخبرة يمنية</p>
+  </footer>
 </div>
 
-<div class ="download-cv">
-  <a href="index.html" class="btn-cv" download>
-    <i></i> الصفحة الرائيسية
-  </a>
-</div>
-</section>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({ duration: 800, once: true, easing: 'ease-out' });
 
-  </div>
-  <script>
-document.addEventListener("DOMContentLoaded", () => {
-  const items = document.querySelectorAll(".timeline-item");
-
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("in-view");
-      }
+  // تأثير الظهور التدريجي لـ timeline
+  document.addEventListener("DOMContentLoaded", () => {
+    const items = document.querySelectorAll(".timeline-item");
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in-view");
+        }
+      });
+    }, { threshold: 0.3 });
+    items.forEach(item => {
+      item.classList.add("timeline-hidden");
+      observer.observe(item);
     });
-  }, {
-    threshold: 0.3
+    const style = document.createElement('style');
+    style.textContent = `
+      .timeline-item.timeline-hidden { opacity: 0; transform: translateX(30px); transition: all 0.7s cubic-bezier(0.2, 0.9, 0.4, 1.1); }
+      .timeline-item.in-view { opacity: 1 !important; transform: translateX(0) !important; }
+    `;
+    document.head.appendChild(style);
   });
 
-  items.forEach(item => {
-    item.classList.add("timeline-hidden");
-    observer.observe(item);
+  // تحسين ظهور الصورة
+  window.addEventListener('load', () => {
+    const img = document.getElementById('profileImg');
+    if(img) {
+      img.style.opacity = '0';
+      img.style.transition = 'opacity 0.6s';
+      setTimeout(() => img.style.opacity = '1', 100);
+    }
   });
-});
 </script>
 </body>
 </html>
-
-  

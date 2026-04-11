@@ -1,154 +1,910 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title> المبرمج زكريا العزعزي</title>
-  <meta name="description" content="  زكريا العزعزي - مبرمج ومصمم مواقع محترف بخبرة في تطوير الويب.">
-  <meta name="keywords" content="زكريا العزعزي  , مبرمج, تصميم مواقع, مطور ويب">
-  <meta name="google-site-verification" content="oub5Op0tHUghlTlB7oSIrtHkKU8dX3xptFDkXF-zaKY" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>زكريا العزعزي - مهندس شبكات ومطور ويب | اليمن</title>
+  <meta name="description" content="المهندس زكريا فيصل العزعزي - مهندس شبكات، مصمم مواقع وتطبيقات، خبير تقني من اليمن">
+  <meta name="keywords" content="زكريا العزعزي, مهندس شبكات, مصمم مواقع, مطور تطبيقات, اليمن, اب">
   
-<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
-<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js" defer></script>
-<div class="about-content" data-aos="fade-left">
-  <script src="script.js" defer></script>
-
-  ...
-</div>
-<link href="https://fonts.googleapis.com/css2?family=Tajawal&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="style.css" />
-  <script src="script.js" defer></script>
+  <!-- CSS & Fonts -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Tajawal', sans-serif;
+      line-height: 1.6;
+      color: #2d3436;
+      background: linear-gradient(145deg, #0b2b3b 0%, #1c5d7a 100%);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+    
+    /* Dark Mode */
+    body.dark-mode {
+      background: linear-gradient(145deg, #0a0f1c, #0f172a, #1e293b);
+      color: #e2e8f0;
+    }
+    
+    body.dark-mode .navbar {
+      background: rgba(0, 0, 0, 0.88);
+      backdrop-filter: blur(12px);
+    }
+    
+    body.dark-mode .skill-card,
+    body.dark-mode .resume-card,
+    body.dark-mode .upload-area,
+    body.dark-mode .file-item {
+      background: #1e293b;
+      color: #f1f5f9;
+      border-color: #ff9f43;
+    }
+    
+    body.dark-mode .about-section {
+      background: rgba(15, 23, 42, 0.96);
+    }
+    
+    body.dark-mode .timeline-content {
+      background: #1e293b;
+      color: #e2e8f0;
+    }
+    
+    body.dark-mode .timeline-content p,
+    body.dark-mode .timeline-content h3 {
+      color: #f1f5f9;
+    }
+    
+    body.dark-mode .certificate-item {
+      background: #1e293b;
+    }
+    
+    body.dark-mode .certificate-item h4,
+    body.dark-mode .certificate-item p {
+      color: #f1f5f9;
+    }
+    
+    /* Navbar */
+    .navbar {
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      padding: 0.8rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+    
+    .logo {
+      background: linear-gradient(135deg, #ff9a9e, #feca57, #ff9f43);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      font-size: 1.5rem;
+      font-weight: 900;
+    }
+    
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 2rem;
+    }
+    
+    .nav-links a {
+      text-decoration: none;
+      color: #2d3436;
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 0.4rem 1rem;
+      border-radius: 40px;
+      transition: all 0.3s;
+    }
+    
+    .nav-links a:hover {
+      background: linear-gradient(95deg, #ff4757, #ff9f43);
+      color: white;
+      transform: translateY(-2px);
+    }
+    
+    body.dark-mode .nav-links a {
+      color: #f1f5f9;
+    }
+    
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    
+    .dark-mode-btn, .menu-icon {
+      background: none;
+      border: none;
+      font-size: 1.4rem;
+      cursor: pointer;
+      color: #2d3436;
+      padding: 0.5rem;
+      border-radius: 50%;
+      width: 42px;
+      height: 42px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    body.dark-mode .dark-mode-btn,
+    body.dark-mode .menu-icon {
+      color: #ffd966;
+    }
+    
+    /* Hero Section */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0 5%;
+      margin-top: 60px;
+      position: relative;
+    }
+    
+    .hero .content {
+      background: rgba(0, 0, 0, 0.5);
+      backdrop-filter: blur(15px);
+      padding: 2.5rem 2rem;
+      border-radius: 80px;
+      border: 1px solid rgba(255, 200, 100, 0.7);
+      box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+      animation: borderPulse 2.8s infinite;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    
+    @keyframes borderPulse {
+      0% { border-color: rgba(255, 100, 80, 0.5); box-shadow: 0 0 0 0 rgba(255,100,80,0.2);}
+      50% { border-color: #ffbe76; box-shadow: 0 0 25px 8px rgba(255,190,118,0.4);}
+      100% { border-color: rgba(255, 100, 80, 0.5); box-shadow: 0 0 0 0 rgba(255,100,80,0.2);}
+    }
+    
+    .greeting-icon {
+      font-size: 3rem;
+      display: inline-block;
+      animation: floatHeart 2.2s infinite ease;
+    }
+    
+    @keyframes floatHeart {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+      100% { transform: translateY(0px); }
+    }
+    
+    .animated-welcome {
+      font-size: 2rem;
+      font-weight: 800;
+      background: linear-gradient(125deg, #FFEAA7, #FFB347, #FF6B6B);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      margin: 1rem 0;
+      letter-spacing: 1px;
+    }
+    
+    .hero-title {
+      font-size: 2.4rem;
+      color: #fff;
+      text-shadow: 0 3px 12px rgba(0,0,0,0.4);
+      margin: 0.8rem 0;
+    }
+    
+    .hero-title span {
+      background: linear-gradient(120deg, #FFD966, #FF9F43, #FF6B6B);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      display: inline-block;
+      font-weight: 900;
+    }
+    
+    .creative-roles {
+      font-size: 1.6rem;
+      font-weight: bold;
+      color: #FFD966;
+      margin: 1rem 0;
+    }
+    
+    .animated-text {
+      display: inline-block;
+      border-left: 3px solid #ff9f43;
+      padding-right: 14px;
+      animation: blinkCursor 0.8s infinite;
+    }
+    
+    @keyframes blinkCursor {
+      0%, 100% { border-left-color: #ff9f43; }
+      50% { border-left-color: transparent; }
+    }
+    
+    .contact-number {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: rgba(0,0,0,0.65);
+      padding: 0.6rem 1.8rem;
+      border-radius: 60px;
+      margin: 1.5rem 0;
+      font-size: 1.4rem;
+      font-weight: bold;
+      backdrop-filter: blur(4px);
+      border: 1px solid #FFB347;
+      transition: all 0.4s;
+    }
+    
+    .contact-number i {
+      color: #25D366;
+      font-size: 1.7rem;
+      animation: ring 1.3s infinite;
+    }
+    
+    @keyframes ring {
+      0% { transform: rotate(0); }
+      25% { transform: rotate(8deg); }
+      75% { transform: rotate(-8deg); }
+      100% { transform: rotate(0); }
+    }
+    
+    .contact-number:hover {
+      transform: scale(1.03);
+      background: #ff4757;
+      border-color: white;
+      box-shadow: 0 0 18px #ff4757;
+    }
+    
+    .contact-number a {
+      color: #FFE08C;
+      text-decoration: none;
+      direction: ltr;
+      font-family: monospace;
+      letter-spacing: 1.5px;
+      font-size: 1.3rem;
+    }
+    
+    .contact-number:hover a {
+      color: white;
+    }
+    
+    .yemen-badge {
+      display: inline-block;
+      background: linear-gradient(95deg, #ff4757, #ff9f43);
+      padding: 0.4rem 1.2rem;
+      border-radius: 50px;
+      font-size: 1rem;
+      margin-top: 0.5rem;
+      color: white;
+      font-weight: bold;
+    }
+    
+    /* About Section */
+    .about-section {
+      padding: 5rem 5%;
+      background: rgba(255, 255, 255, 0.96);
+    }
+    
+    .about-container {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 2.5rem;
+      align-items: center;
+      max-width: 1150px;
+      margin: 0 auto;
+    }
+    
+    .about-image {
+      text-align: center;
+    }
+    
+    .about-image img {
+      width: 75%;
+      max-width: 280px;
+      border-radius: 35px;
+      box-shadow: 0 20px 35px rgba(0,0,0,0.2);
+      border: 4px solid #ff9f43;
+      transition: 0.4s;
+    }
+    
+    .about-image img:hover {
+      transform: scale(1.02);
+      border-color: #ff4757;
+    }
+    
+    .about-content h2 {
+      font-size: 2.6rem;
+      background: linear-gradient(135deg, #ff4757, #ff9f43);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      margin-bottom: 1rem;
+    }
+    
+    /* Skills Section */
+    .skills-section {
+      padding: 2rem 0 3rem;
+      background: linear-gradient(145deg, #fef9f0, #fff5e6);
+    }
+    
+    body.dark-mode .skills-section {
+      background: linear-gradient(145deg, #111827, #1f2a3e);
+    }
+    
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      max-width: 1100px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    
+    .skill-card {
+      background: white;
+      padding: 1.5rem 1.2rem;
+      border-radius: 60px;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.4s;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+      min-width: 170px;
+      border-bottom: 4px solid #ff9f43;
+    }
+    
+    .skill-card i {
+      font-size: 3rem;
+      background: linear-gradient(145deg, #ff4757, #ff9f43);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      margin-bottom: 0.5rem;
+      display: inline-block;
+    }
+    
+    .skill-card h4 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin-top: 0.4rem;
+    }
+    
+    .skill-card:hover {
+      transform: translateY(-12px) scale(1.02);
+      box-shadow: 0 25px 40px rgba(255, 71, 87, 0.25);
+      border-bottom-color: #ff4757;
+    }
+    
+    /* Resume Section - Enhanced Icons & Colors */
+    .resume-section {
+      padding: 5rem 5%;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+    }
+    
+    .resume-title {
+      text-align: center;
+      color: white;
+      font-size: 2.5rem;
+      margin-bottom: 2rem;
+      position: relative;
+    }
+    
+    .resume-title:after {
+      content: '';
+      position: absolute;
+      bottom: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100px;
+      height: 4px;
+      background: #ffd32a;
+      border-radius: 2px;
+    }
+    
+    .resume-card {
+      background: white;
+      border-radius: 40px;
+      padding: 2.5rem;
+      box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+      transition: all 0.3s;
+    }
+    
+    .resume-header {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+      padding-bottom: 1rem;
+      border-bottom: 2px dashed #ff9f43;
+    }
+    
+    .resume-icon {
+      width: 80px;
+      height: 80px;
+      background: linear-gradient(135deg, #ff4757, #ff9f43);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+      color: white;
+      box-shadow: 0 10px 20px rgba(255,71,87,0.3);
+    }
+    
+    .resume-name h3 {
+      font-size: 1.8rem;
+      color: #2d3436;
+    }
+    
+    .resume-name p {
+      color: #ff9f43;
+      font-weight: 600;
+    }
+    
+    .resume-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin: 2rem 0;
+    }
+    
+    .resume-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.2rem;
+      background: linear-gradient(135deg, #f8f9fa, #fff5e6);
+      border-radius: 25px;
+      transition: all 0.3s;
+      border-right: 4px solid #ff9f43;
+    }
+    
+    .resume-item:hover {
+      transform: translateX(-5px);
+      background: linear-gradient(135deg, #fff0e0, #ffe6d5);
+      border-right-color: #ff4757;
+    }
+    
+    .resume-item i {
+      font-size: 2rem;
+      background: linear-gradient(135deg, #ff4757, #ff9f43);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+    
+    .resume-item h4 {
+      font-size: 1.1rem;
+      color: #2d3436;
+      margin-bottom: 0.2rem;
+    }
+    
+    .resume-item p {
+      color: #636e72;
+      font-size: 0.85rem;
+    }
+    
+    .skills-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin: 1.5rem 0;
+    }
+    
+    .skill-badge {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      padding: 0.5rem 1.2rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    
+    .certificate-section {
+      margin-top: 2rem;
+      padding-top: 1rem;
+    }
+    
+    .certificate-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    
+    .certificate-item {
+      background: #f8f9fa;
+      padding: 1rem;
+      border-radius: 20px;
+      text-align: center;
+      transition: all 0.3s;
+    }
+    
+    .certificate-item:hover {
+      transform: translateY(-5px);
+      background: #e9ecef;
+    }
+    
+    .certificate-item i {
+      font-size: 2rem;
+      color: #ff9f43;
+      margin-bottom: 0.5rem;
+    }
+    
+    /* Navigation Button to Second Page */
+    .nav-to-resume {
+      text-align: center;
+      margin: 2rem auto 1rem;
+    }
+    
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: linear-gradient(135deg, #ff9f43, #ff4757);
+      color: white;
+      padding: 0.9rem 2.2rem;
+      border-radius: 60px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.1rem;
+      transition: all 0.3s;
+      box-shadow: 0 10px 25px rgba(255, 71, 87, 0.4);
+      border: none;
+      cursor: pointer;
+    }
+    
+    .btn-secondary:hover {
+      transform: scale(1.05);
+      background: linear-gradient(135deg, #ff4757, #ff9f43);
+      box-shadow: 0 15px 30px rgba(255, 71, 87, 0.6);
+    }
+    
+    /* Upload Section */
+    .upload-area {
+      background: white;
+      border: 3px dashed #ff9f43;
+      border-radius: 40px;
+      padding: 2rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    
+    .upload-area:hover {
+      background: #fff5e6;
+      transform: scale(1.01);
+    }
+    
+    .file-item {
+      background: white;
+      padding: 0.8rem;
+      border-radius: 30px;
+      margin: 0.6rem 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    /* Footer */
+    .main-footer {
+      background: linear-gradient(135deg, #0b2b3b, #134b5e);
+      color: white;
+      text-align: center;
+      padding: 2rem;
+    }
+    
+    .social-icons a {
+      color: white;
+      font-size: 1.8rem;
+      margin: 0 12px;
+      transition: 0.3s;
+      display: inline-block;
+    }
+    
+    .social-icons a:hover {
+      color: #ff9f43;
+      transform: translateY(-6px);
+    }
+    
+    #scrollTopBtn {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 48px;
+      height: 48px;
+      background: #ff4757;
+      color: white;
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      display: none;
+      z-index: 999;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+    
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        background: white;
+        position: absolute;
+        top: 100%;
+        width: 100%;
+        left: 0;
+        padding: 1rem;
+      }
+      body.dark-mode .nav-links {
+        background: #0f172a;
+      }
+      .nav-links.active {
+        display: flex;
+      }
+      .about-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .hero-title {
+        font-size: 1.8rem;
+      }
+      .animated-welcome {
+        font-size: 1.4rem;
+      }
+      .resume-header {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
 </head>
-<button id="scrollTopBtn" title="العودة للأعلى">
-  <i class="fas fa-arrow-up"></i>
-</button>
 
 <body>
+  <button id="scrollTopBtn"><i class="fas fa-arrow-up"></i></button>
+
   <header>
     <nav class="navbar">
-      <h1 class="logo" style="color: red;"> زكريا فيصل العزعزي</h1>
-      <ul class="nav-links" id="navLinks" >
-        <li style="color: blue;"><a href="#home">الرئيسية</a></li>
-        <li ><a href="about.html">من أنا</a></li>
-        <li><a href="#services">الخدمات</a></li>
-        <li><a href="#portfolio">الأعمال</a></li>
-        <li><a href="#icon">تواصل</a></li>
+      <h1 class="logo">🇾🇪 Zakaria Al-Azzazi</h1>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">الرئيسية</a></li>
+        <li><a href="#about">من أنا</a></li>
+        <li><a href="#skills">المهارات</a></li>
+        <li><a href="#upload">رفع الملفات</a></li>
+        <li><a href="#resume">السيرة الذاتية</a></li>
+        <li><a href="#contact">تواصل</a></li>
       </ul>
-      
-       <a href="" class="scroll-down"><i class="fas fa-angle-down"></i></a>
       <div class="nav-actions">
-        <button class="dark-mode-btn" onclick="toggleDarkMode()" title="الوضع الليلي">
-          <i class="fas fa-moon"></i>
-        </button>
-        <!-- أضف أيقونة للقائمة -->
-<div class="menu-icon" onclick="toggleMenu()">☰</div>
-
-        </button>
+        <button class="dark-mode-btn" onclick="toggleDarkMode()"><i class="fas fa-moon"></i></button>
+        <div class="menu-icon" onclick="toggleMenu()">☰</div>
       </div>
     </nav>
   </header>
 
   <main>
     <section id="home" class="hero">
-      <div class="content">
-       <h2 style="font-size: 25px;">مرحباً، أنا <span>زيكو العزعزي</span></h2>
-       <h2 class="typing"></h2>
-            
-        <p style="font-size: 30px; color: blue;">مبرمج ومصمم مواقع ,خبير في تطوير الويب والتطبيقات</p>
-     
-        
+      <div class="content" data-aos="zoom-in-up">
+        <div class="greeting-icon">✨💎✨</div>
+        <div class="animated-welcome animate__animated animate__pulse animate__infinite">
+          <i class="fas fa-code"></i> مرحباً في فضاء الإبداع <i class="fas fa-laptop"></i>
+        </div>
+        <h2 class="hero-title">أنا <span>المهندس زكريا فيصل العزعزي</span></h2>
+        <div class="creative-roles">
+          <span class="animated-text" id="dynamicRole"></span>
+        </div>
+        <div class="contact-number">
+          <i class="fab fa-whatsapp"></i>
+          <a href="https://wa.me/967771312997" target="_blank">📞 771312997</a>
+          <i class="fas fa-phone-alt"></i>
+        </div>
+        <div class="yemen-badge"><i class="fas fa-map-marker-alt"></i> اليمن · إب</div>
       </div>
     </section>
   </main>
+
+  <!-- About Section -->
   <section id="about" class="about-section">
     <div class="about-container">
-      <div class="about-image">
-        <img  style="border: 10px; border-color: brown;" id="about-img" src="1.jpg" alt=" زكريا فيصل العزعزي " />
+      <div class="about-image" data-aos="fade-left">
+        <img src="1.jpeg" alt="زكريا فيصل العزعزي" onerror="this.src='https://placehold.co/400x400/ff9f43/white?text=Zakaria'">
       </div>
-      <div class="about-content">
-        <h2>من أنا</h2>
-        <p style="font-family:'Times New Roman', Times, serif ;">
-          أنا <strong>  زكريا فيصل العزعزي</strong>، مبرمج ومصمم واجهات أمامية بخبرة  في تطوير المواقع والتطبيقات باستخدام HTML, CSS, JavaScript، وأطر العمل الحديثة.
-        </p>
-        <p>
-          أحرص على تقديم حلول تقنية فعالة وتصاميم عصرية متجاوبة تلبي توقعات العملاء. أحب التحديات البرمجية وأتابع آخر تقنيات تطوير الويب.
-        </p>
+      <div class="about-content" data-aos="fade-right">
+        <h2>🇾🇪 المهندس زكريا فيصل</h2>
+        <p>مهندس شبكات معتمد، ومصمم مواقع وتطبيقات بخبرة تمتد لأكثر من 3 سنوات في المجال التقني. أدمج بين الإبداع الهندسي والبرمجي لتقديم حلول متكاملة.</p>
+        <p>أعمل على تصميم أنظمة شبكات آمنة، وتطوير واجهات ويب جذابة، وتطبيقات هجينة باستخدام أحدث التقنيات. حاصل على شهادات في CCNA وأمن المعلومات وتطوير الويب.</p>
+        <div class="yemen-badge" style="background: #ff9f43;"><i class="fas fa-microchip"></i> مهندس شبكات | مطور Flutter | خبير UX/UI</div>
       </div>
     </div>
-.
-    <div class="skills-section">
-    <h3 class="section-title" style="text-align: center;">مهاراتي</h3>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills-section">
+    <h3 style="text-align: center; font-size: 2.5rem; background: linear-gradient(135deg,#ff4757,#ff9f43); background-clip:text; -webkit-background-clip:text; color:transparent; margin: 1rem 0 0.5rem;">مهاراتي الاحترافية</h3>
     <div class="skills-grid">
-      <div class="skill-card" data-skill="html">
-        <i class="fab fa-html5"></i>
-        <h4>HTML5</h4>
+      <div class="skill-card" onclick="showSkillMsg('هندسة الشبكات')"><i class="fas fa-network-wired"></i><h4>هندسة الشبكات</h4><p>Cisco, Routing</p></div>
+      <div class="skill-card" onclick="showSkillMsg('تطوير الواجهات')"><i class="fab fa-html5"></i><h4>Frontend</h4><p>HTML, CSS, JS</p></div>
+      <div class="skill-card" onclick="showSkillMsg('تطبيقات Flutter')"><i class="fab fa-flutter"></i><h4>Flutter</h4><p>Android & iOS</p></div>
+      <div class="skill-card" onclick="showSkillMsg('قواعد البيانات')"><i class="fas fa-database"></i><h4>قواعد بيانات</h4><p>MySQL, Firebase</p></div>
+      <div class="skill-card" onclick="showSkillMsg('أمن الشبكات')"><i class="fas fa-shield-alt"></i><h4>أمن سيبراني</h4><p>Firewall, VPN</p></div>
+      <div class="skill-card" onclick="showSkillMsg('UI/UX Design')"><i class="fas fa-pen-fancy"></i><h4>UI/UX</h4><p>تصميم تجارب</p></div>
+    </div>
+  </section>
+
+  <!-- Upload Section -->
+  <section id="upload" class="upload-section" style="background: linear-gradient(145deg,#f8f9fa,#e9ecef); padding:4rem 5%;">
+    <div class="upload-container" style="max-width:800px; margin:0 auto; text-align:center;">
+      <h2 style="font-size:2.2rem; color:#ff4757;">📁 رفع الملفات</h2>
+      <div class="upload-area" id="uploadArea" onclick="document.getElementById('fileInput').click()" ondragover="event.preventDefault()" ondrop="handleDrop(event)">
+        <i class="fas fa-cloud-upload-alt" style="font-size:3.5rem; color:#ff9f43;"></i>
+        <h3>اسحب ملفاتك أو انقر هنا</h3>
+        <input type="file" id="fileInput" multiple style="display:none;" onchange="handleFileSelect(this.files)">
       </div>
-      <div class="skill-card" data-skill="css">
-        <i class="fab fa-css3-alt"></i>
-        <h4>CSS3</h4>
+      <div class="files-list" id="filesList"></div>
+    </div>
+  </section>
+
+  <!-- Resume Section with Enhanced Icons -->
+  <section id="resume" class="resume-section">
+    <div class="resume-container" style="max-width:1100px; margin:auto;">
+      <h2 class="resume-title">📄 السيرة الذاتية</h2>
+      <div class="resume-card" data-aos="zoom-in">
+        <div class="resume-header">
+          <div class="resume-icon"><i class="fas fa-user-astronaut"></i></div>
+          <div class="resume-name">
+            <h3>زكريا فيصل العزعزي</h3>
+            <p><i class="fas fa-map-marker-alt"></i> اليمن - إب</p>
+          </div>
+        </div>
+        <div class="resume-grid">
+          <div class="resume-item"><i class="fas fa-network-wired"></i><div><h4>مهندس شبكات</h4><p>تصميم وإدارة الشبكات وأنظمة الاتصالات</p></div></div>
+          <div class="resume-item"><i class="fas fa-mobile-alt"></i><div><h4>مطور تطبيقات Flutter</h4><p>تطبيقات متعددة المنصات</p></div></div>
+          <div class="resume-item"><i class="fas fa-code"></i><div><h4>مطور ويب Frontend</h4><p>HTML, CSS, JavaScript متقدم</p></div></div>
+          <div class="resume-item"><i class="fas fa-database"></i><div><h4>قواعد البيانات</h4><p>MySQL, Firebase, SQLite</p></div></div>
+        </div>
+        <div class="skills-badges">
+          <span class="skill-badge"><i class="fab fa-cisco"></i> CCNA</span>
+          <span class="skill-badge"><i class="fas fa-shield-alt"></i> أمن الشبكات</span>
+          <span class="skill-badge"><i class="fas fa-paint-brush"></i> UI/UX</span>
+          <span class="skill-badge"><i class="fab fa-flutter"></i> Flutter</span>
+          <span class="skill-badge"><i class="fab fa-js"></i> JavaScript</span>
+        </div>
+        <div class="certificate-section">
+          <h4 style="font-size:1.3rem; margin-bottom:1rem;"><i class="fas fa-certificate"></i> الشهادات والدورات</h4>
+          <div class="certificate-grid">
+            <div class="certificate-item"><i class="fas fa-certificate"></i><h5>الرخصة الدولية لقيادة الحاسوب</h5><p>ICDL - 2024</p></div>
+            <div class="certificate-item"><i class="fas fa-laptop-code"></i><h5>تطوير واجهات متقدمة</h5><p>HTML, CSS, JS - 2025</p></div>
+            <div class="certificate-item"><i class="fas fa-language"></i><h5>دورات اللغة الإنجليزية</h5><p>7 مستويات متقدمة</p></div>
+            <div class="certificate-item"><i class="fab fa-flutter"></i><h5>تطوير Flutter</h5><p>أكاديمية رواد التقنية - 2025</p></div>
+          </div>
+        </div>
       </div>
-      <div class="skill-card" data-skill="js">
-        <i class="fab fa-js-square"></i>
-        <h4>JavaScript</h4>
-      </div>
-      <div class="skill-card" data-skill="responsive">
-        <i class="fas fa-code"></i>
-        <h4>تصميم متجاوب</h4>
-      </div>
-      <div class="skill-card" data-skill="performance">
-        <i class="fas fa-tools"></i>
-        <h4>تحسين الأداء</h4>
-      </div>
-      <div class="skill-card" data-skill="design">
-        <i class="fas fa-paint-brush"></i>
-        <h4>تصميم عصري</h4>
+      
+      <!-- زر الانتقال إلى الصفحة الثانية -->
+      <div class="nav-to-resume">
+        <a href="resume-details.html" class="btn-secondary">
+          <i class="fas fa-arrow-left"></i> السيرة التفصيلية
+          <i class="fas fa-file-alt"></i>
+        </a>
       </div>
     </div>
+  </section>
 
-    <div id="skill-details" class="skill-details hidden">
-      <button class="close-btn" onclick="closeSkill()">×</button>
-      <div id="skill-content"></div>
-    </div>
-  </div>
-
-</section>
-
-<footer class="main-footer">
-  <div class="footer-content">
-    <h4 id="icon">تواصل معي</h4>
+  <footer class="main-footer">
+    <h4 id="contact">📱 تواصل معي</h4>
     <div class="social-icons">
-      
-      <a href="https://wa.me/967771312997" target="_blank" title="واتساب"><i class="fab fa-whatsapp"></i></a>
-      
-      <a href="https://www.instagram.com/zakaria_12g" target="_blank" title="تابعني على إنستغرام">
-      <i class="fab fa-instagram"></i>
-    </a>
-  </div>
-  <p>© 2025   زكريا فيصل العزعزي. جميع الحقوق محفوظة.</p>
-</footer>
-      
+      <a href="https://wa.me/967771312997" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://www.instagram.com/zakaria_12g" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+      <a href="#"><i class="fab fa-github"></i></a>
+    </div>
+    <p>© 2026 المهندس زكريا فيصل العزعزي - مهندس شبكات ومطور ويب | اليمن 🇾🇪</p>
+  </footer>
 
-</footer>
-<!-- <div  class="eiss">
-  <h5> م/ما</h5>
-
-
-
-</div> -->
-
-
-
-
-<div id="welcomePopup" class="welcome-popup hidden">
-  <div class="popup-content">
-    <h2>مرحباً بك 👋</h2>
-    <p>أنا <strong>  زكريا فيصل العزعزي</strong>، سعيد بزيارتك لموقعي!</p>
-    <button onclick="closeWelcome()">ابدأ التصفح</button>
-  </div>
-</div>
-
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 800, once: true });
+    
+    function toggleDarkMode() {
+      document.body.classList.toggle('dark-mode');
+      const icon = document.querySelector('.dark-mode-btn i');
+      if(document.body.classList.contains('dark-mode')) {
+        icon.classList.remove('fa-moon');
+        icon.classList.add('fa-sun');
+        localStorage.setItem('darkMode', 'enabled');
+      } else {
+        icon.classList.remove('fa-sun');
+        icon.classList.add('fa-moon');
+        localStorage.setItem('darkMode', 'disabled');
+      }
+    }
+    if(localStorage.getItem('darkMode') === 'enabled') {
+      document.body.classList.add('dark-mode');
+      document.querySelector('.dark-mode-btn i')?.classList.replace('fa-moon', 'fa-sun');
+    }
+    
+    function toggleMenu() {
+      document.getElementById('navLinks').classList.toggle('active');
+    }
+    
+    const scrollBtn = document.getElementById('scrollTopBtn');
+    window.onscroll = () => {
+      scrollBtn.style.display = (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) ? "flex" : "none";
+    };
+    scrollBtn.onclick = () => window.scrollTo({top: 0, behavior: 'smooth'});
+    
+    const roles = ["مهندس شبكات محترف", "مصمم مواقع ويب", "خبير تطبيقات Flutter", "مهندس أمن سيبراني", "مطور واجهات مبتكر"];
+    let roleIndex = 0, charIndexRole = 0;
+    const dynamicSpan = document.getElementById('dynamicRole');
+    function typeRole() {
+      if(charIndexRole < roles[roleIndex].length) {
+        dynamicSpan.textContent += roles[roleIndex].charAt(charIndexRole);
+        charIndexRole++;
+        setTimeout(typeRole, 90);
+      } else {
+        setTimeout(eraseRole, 2000);
+      }
+    }
+    function eraseRole() {
+      if(charIndexRole > 0) {
+        dynamicSpan.textContent = roles[roleIndex].substring(0, charIndexRole-1);
+        charIndexRole--;
+        setTimeout(eraseRole, 45);
+      } else {
+        roleIndex = (roleIndex + 1) % roles.length;
+        setTimeout(typeRole, 500);
+      }
+    }
+    setTimeout(typeRole, 400);
+    
+    function showSkillMsg(msg) {
+      alert(`✨ ${msg} ✨\nمهارة احترافية أتقنها وأطورها باستمرار.`);
+    }
+    
+    let filesListArr = [];
+    function handleFileSelect(files) { for(let f of files) addFileToList(f); }
+    function handleDrop(e) { e.preventDefault(); handleFileSelect(e.dataTransfer.files); }
+    function addFileToList(file) {
+      const listDiv = document.getElementById('filesList');
+      const fid = Date.now() + '_' + Math.random();
+      const sizeKB = (file.size/1024).toFixed(2);
+      const item = document.createElement('div');
+      item.className = 'file-item';
+      item.id = fid;
+      item.innerHTML = `<div><i class="fas fa-file-alt"></i> ${file.name} (${sizeKB} KB)</div><i class="fas fa-trash-alt" style="color:#ff4757; cursor:pointer;" onclick="removeFile('${fid}')"></i>`;
+      listDiv.appendChild(item);
+      const reader = new FileReader();
+      reader.onload = e => { filesListArr.push({id:fid, name:file.name, size:sizeKB}); localStorage.setItem('uploadedUserFiles', JSON.stringify(filesListArr)); };
+      reader.readAsDataURL(file);
+    }
+    function removeFile(id) { document.getElementById(id)?.remove(); filesListArr = filesListArr.filter(f => f.id !== id); localStorage.setItem('uploadedUserFiles', JSON.stringify(filesListArr)); }
+    const saved = localStorage.getItem('uploadedUserFiles');
+    if(saved) { JSON.parse(saved).forEach(f => { const d = document.getElementById('filesList'); const it = document.createElement('div'); it.className='file-item'; it.id=f.id; it.innerHTML = `<div><i class="fas fa-file"></i> ${f.name} (${f.size} KB)</div><i class="fas fa-trash-alt" style="color:#ff4757; cursor:pointer;" onclick="removeFile('${f.id}')"></i>`; d.appendChild(it); }); }
+    
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if(target) target.scrollIntoView({ behavior: 'smooth' });
+        if(document.getElementById('navLinks')?.classList.contains('active')) toggleMenu();
+      });
+    });
+  </script>
 </body>
-
 </html>
