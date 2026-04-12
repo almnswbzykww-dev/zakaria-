@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>السيرة الذاتية - المهندس زكريا فيصل العزعزي</title>
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Tajawal', sans-serif;
+      background: linear-gradient(145deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+      min-height: 100vh;
+      padding: 2rem;
+    }
+    ::-webkit-scrollbar { width: 10px; }
+    ::-webkit-scrollbar-track { background: #1a1a2e; border-radius: 10px; }
+    ::-webkit-scrollbar-thumb { background: linear-gradient(135deg, #ff4757, #ff9f43); border-radius: 10px; }
+    
+    body.dark-mode {
+      background: linear-gradient(145deg, #0a0f1c 0%, #0f172a 50%, #1e293b 100%);
+    }
+    body.dark-mode .main-wrapper { background: #1e293b; color: #e2e8f0; }
+    body.dark-mode .about-section { background: #1e293b; }
+    body.dark-mode .resume-section { background: #0f172a; }
+    body.dark-mode .timeline-content { background: #1e293b; color: #e2e8f0; }
+    body.dark-mode .certificate-item { background: #1e293b; }
+    body.dark-mode .nav-btn { background: #1e293b; color: #ff9f43; border-color: #ff9f43; }
+    
+    .main-wrapper {
+      max-width: 1200px;
+      margin: 0 auto;
+      background: rgba(255, 255, 255, 0.96);
+      border-radius: 48px;
+      overflow: hidden;
+      box-shadow: 0 35px 70px rgba(0,0,0,0.3);
+    }
+    
+    .nav-bar {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      border-bottom: 1px solid rgba(255,159,67,0.3);
+    }
+    .nav-logo { font-size: 1.3rem; font-weight: 900; background: linear-gradient(135deg, #ff4757, #ff9f43); background-clip: text; -webkit-background-clip: text; color: transparent; }
+    .nav-buttons { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .nav-btn {
+      background: linear-gradient(135deg, #ff4757, #ff9f43);
+      color: white;
+      text-decoration: none;
+      padding: 0.5rem 1.2rem;
+      border-radius: 40px;
+      font-weight: 600;
+      transition: all 0.3s;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      border: 1px solid rgba(255,255,255,0.3);
+    }
+    .nav-btn:hover { transform: translateY(-2px); box-shadow: 0 5px 15px rgba(255,71,87,0.4); }
+    .dark-mode-btn {
+      background: none;
+      border: none;
+      font-size: 1.3rem;
+      cursor: pointer;
+      color: #2d3436;
+      padding: 0.5rem;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      transition: 0.3s;
+    }
+    body.dark-mode .dark-mode-btn { color: #ffd966; }
+    
+    .about-section { padding: 2rem; background: #fff; }
+    .about-container { display: flex; gap: 2rem; align-items: center; flex-wrap: wrap; justify-content: center; }
+    .about-image .img-frame {
+      display: inline-block;
+      border-radius: 35% 65% 30% 70% / 55% 40% 60% 45%;
+      background: linear-gradient(135deg, #ff4757, #ff9f43, #feca57);
+      padding: 5px;
+      animation: morphFrame 6s ease-in-out infinite;
+    }
+    @keyframes morphFrame { 0%,100% { border-radius: 35% 65% 30% 70% / 55% 40% 60% 45%; } 50% { border-radius: 55% 45% 60% 40% / 45% 55% 45% 55%; } }
+    .about-image img { width: 200px; border-radius: 33% 67% 28% 72% / 53% 38% 62% 47%; display: block; border: 3px solid white; }
+    .about-content h2 { font-size: 2rem; background: linear-gradient(135deg, #ff4757, #ff9f43); background-clip: text; -webkit-background-clip: text; color: transparent; }
+    .yemen-badge { display: inline-block; background: linear-gradient(95deg, #ff4757, #ff9f43); padding: 0.3rem 1rem; border-radius: 50px; color: white; font-weight: bold; margin-top: 1rem; }
+    
+    .resume-section { padding: 2rem; background: #fef9f0; }
+    .section-title { text-align: center; font-size: 2rem; font-weight: 800; background: linear-gradient(135deg, #ff4757, #ff9f43); background-clip: text; -webkit-background-clip: text; color: transparent; margin-bottom: 2rem; }
+    
+    .timeline { position: relative; max-width: 900px; margin: auto; padding-right: 30px; }
+    .timeline::before { content: ''; position: absolute; right: 20px; top: 0; bottom: 0; width: 3px; background: linear-gradient(180deg, #ff9f43, #ff4757); }
+    .timeline-item { position: relative; margin-bottom: 2rem; padding-right: 55px; opacity: 0; transform: translateX(30px); transition: all 0.6s ease-out; }
+    .timeline-item.in-view { opacity: 1; transform: translateX(0); }
+    .timeline-icon { position: absolute; right: -5px; top: 0; width: 42px; height: 42px; background: linear-gradient(135deg, #ff9f43, #ff4757); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem; }
+    .timeline-content { background: white; padding: 1rem; border-radius: 20px; border-right: 4px solid #ff9f43; transition: 0.3s; }
+    .timeline-content:hover { transform: translateX(-5px); }
+    .timeline-content .date { display: inline-block; background: #ff9f43; color: white; padding: 0.2rem 0.8rem; border-radius: 30px; font-size: 0.7rem; margin-bottom: 0.5rem; }
+    
+    .certificates { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; margin: 2rem auto; }
+    .certificate-item { background: white; padding: 1.5rem; border-radius: 25px; text-align: center; transition: 0.4s; }
+    .certificate-item:hover { transform: translateY(-8px); }
+    .certificate-item i { font-size: 2.2rem; background: linear-gradient(135deg, #ff4757, #ff9f43); background-clip: text; -webkit-background-clip: text; color: transparent; }
+    
+    .btn-cv { display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg, #ff9f43, #ff4757); color: white; padding: 0.8rem 2rem; border-radius: 60px; text-decoration: none; font-weight: 800; transition: 0.3s; cursor: pointer; margin-top: 1rem; }
+    .btn-cv:hover { transform: scale(1.05); }
+    
+    footer { text-align: center; padding: 1.5rem; background: linear-gradient(135deg, #0b2b3b, #134b5e); color: white; }
+    #scrollTopBtn { position: fixed; bottom: 30px; right: 30px; width: 48px; height: 48px; background: #ff4757; color: white; border: none; border-radius: 50%; cursor: pointer; display: none; z-index: 999; }
+    
+    @media (max-width: 768px) {
+      .about-container { flex-direction: column; text-align: center; }
+      .nav-bar { flex-direction: column; }
+      .timeline::before { right: 15px; }
+      .timeline-item { padding-right: 45px; }
+      .timeline-icon { width: 35px; height: 35px; right: -8px; }
+    }
+    .timeline-hidden { opacity: 0; transform: translateX(30px); transition: all 0.6s ease-out; }
+    .timeline-item.in-view { opacity: 1 !important; transform: translateX(0) !important; }
+  </style>
+</head>
+
+<body>
+  <button id="scrollTopBtn"><i class="fas fa-arrow-up"></i></button>
+
+  <div class="main-wrapper">
+    <div class="nav-bar">
+      <div class="nav-logo"><i class="fas fa-code"></i> المهندس زكريا العزعزي</div>
+      <div class="nav-buttons">
+        <button class="nav-btn" onclick="goToPage('index.html')"><i class="fas fa-home"></i> الرئيسية</button>
+        <button class="nav-btn" onclick="goToPage('resume-details.html')"><i class="fas fa-file-alt"></i> السيرة الذاتية</button>
+        <button class="dark-mode-btn" onclick="toggleDarkMode()"><i class="fas fa-moon"></i></button>
+      </div>
+    </div>
+    
+    <section class="about-section">
+      <div class="about-container">
+        <div class="about-image">
+          <div class="img-frame"><img src="2.jpeg" alt="زكريا فيصل العزعزي" onerror="this.src='https://placehold.co/250x250/ff9f43/white?text=Zakaria'"></div>
+        </div>
+        <div class="about-content">
+          <h2>🇾🇪 زكريا فيصل العزعزي</h2>
+          <p>مهندس تقنية معلومات، مطور ويب Front-end ومصمم تطبيقات Flutter من اليمن - إب. خبرة تمتد لأكثر من 4 سنوات في المجال التقني.</p>
+          <div class="yemen-badge"><i class="fas fa-map-marker-alt"></i> اليمن · إب</div>
+        </div>
+      </div>
+    </section>
+    
+    <section class="resume-section">
+      <h2 class="section-title">🏆 مسيرتي المهنية</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-icon"><i class="fas fa-laptop-code"></i></div>
+          <div class="timeline-content"><h3>مطور واجهات أمامية</h3><span class="date">2024 - الآن</span><p>بناء تطبيقات ومواقع تفاعلية باستخدام HTML, CSS, JS</p></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-icon"><i class="fas fa-bezier-curve"></i></div>
+          <div class="timeline-content"><h3>مشاريع فريلانس</h3><span class="date">2024 - 2025</span><p>إنجاز أكثر من 10 مشاريع محلية وعربية</p></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="timeline-content"><h3>بكالوريوس تقنية معلومات</h3><span class="date">2025 - 2026</span><p>جامعة العلوم والتكنولوجيا</p></div>
+        </div>
+      </div>
+      
+      <h2 class="section-title">📜 الشهادات والدورات</h2>
+      <div class="certificates">
+        <div class="certificate-item"><i class="fas fa-certificate"></i><h4>الرخصة الدولية لقيادة الحاسوب</h4><p>ICDL - 2024</p></div>
+        <div class="certificate-item"><i class="fab fa-html5"></i><h4>تطوير واجهات متقدمة</h4><p>HTML, CSS, JS - 2025</p></div>
+        <div class="certificate-item"><i class="fas fa-language"></i><h4>دورات اللغة الإنجليزية</h4><p>7 مستويات متقدمة</p></div>
+        <div class="certificate-item"><i class="fab fa-flutter"></i><h4>تطوير تطبيقات Flutter</h4><p>أكاديمية رواد التقنية - 2025</p></div>
+      </div>
+      
+      <div style="text-align: center;">
+        <button class="btn-cv" onclick="goToPage('index.html')"><i class="fas fa-arrow-right"></i> العودة إلى الصفحة الرئيسية <i class="fas fa-home"></i></button>
+      </div>
+    </section>
+    
+    <footer>
+      <p><i class="fas fa-crown"></i> زكريا فيصل العزعزي - مبرمج ومطور ويب يمني</p>
+      <p>📍 اليمن - إب | <i class="fas fa-code"></i> خبرة وإبداع</p>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 800, once: true });
+    
+    // دالة التنقل الرئيسية - نفس الدالة في الصفحة الرئيسية
+    function goToPage(pageName) {
+      window.location.href = pageName;
+    }
+    
+    function toggleDarkMode() {
+      document.body.classList.toggle('dark-mode');
+      const icon = document.querySelector('.dark-mode-btn i');
+      if(document.body.classList.contains('dark-mode')) {
+        icon.classList.remove('fa-moon');
+        icon.classList.add('fa-sun');
+        localStorage.setItem('darkMode', 'enabled');
+      } else {
+        icon.classList.remove('fa-sun');
+        icon.classList.add('fa-moon');
+        localStorage.setItem('darkMode', 'disabled');
+      }
+    }
+    if(localStorage.getItem('darkMode') === 'enabled') {
+      document.body.classList.add('dark-mode');
+      document.querySelector('.dark-mode-btn i')?.classList.replace('fa-moon', 'fa-sun');
+    }
+    
+    const scrollBtn = document.getElementById('scrollTopBtn');
+    window.onscroll = () => { scrollBtn.style.display = (window.scrollY > 200) ? "flex" : "none"; };
+    scrollBtn.onclick = () => window.scrollTo({top: 0, behavior: 'smooth'});
+    
+    document.addEventListener("DOMContentLoaded", () => {
+      const items = document.querySelectorAll(".timeline-item");
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add("in-view"); });
+      }, { threshold: 0.3 });
+      items.forEach(item => { item.classList.add("timeline-hidden"); observer.observe(item); });
+    });
+  </script>
+</body>
+</html>
