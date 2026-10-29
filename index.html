@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
@@ -211,6 +211,31 @@
       .hero-profile-img { width: 100px; height: 100px; }
       .marquee-content span { font-size: 0.9rem; }
     }
+
+    /* إصلاح وضوح نصوص السيرة الذاتية في الوضع الداكن والفاتح */
+    .resume-card { color: #1f2937; }
+    .resume-header h3 { color: #1f2937; }
+    .resume-header p { color: #475569; }
+    .resume-item { color: #1f2937 !important; }
+    .resume-item h4 { color: #172033 !important; font-weight: 800; }
+    .resume-item p { color: #475569 !important; }
+    .resume-item > i { color: #ff8a24 !important; font-size: 1.5rem; flex-shrink: 0; }
+    .certificate-section { color: #1f2937 !important; }
+    .certificate-section > h4 { color: #1f2937 !important; }
+    .certificate-item { color: #1f2937 !important; }
+    .certificate-item h5 { color: #172033 !important; font-weight: 800; }
+    .certificate-item p { color: #475569 !important; }
+    body.dark-mode .resume-card { color: #f1f5f9; }
+    body.dark-mode .resume-header h3 { color: #f8fafc !important; }
+    body.dark-mode .resume-header p { color: #cbd5e1 !important; }
+    body.dark-mode .resume-item { background: #f8fafc !important; color: #1f2937 !important; }
+    body.dark-mode .resume-item h4 { color: #172033 !important; }
+    body.dark-mode .resume-item p { color: #475569 !important; }
+    body.dark-mode .certificate-section,
+    body.dark-mode .certificate-section > h4 { color: #f8fafc !important; }
+    body.dark-mode .certificate-item { background: #f8fafc !important; color: #1f2937 !important; }
+    body.dark-mode .certificate-item h5 { color: #172033 !important; }
+    body.dark-mode .certificate-item p { color: #475569 !important; }
   </style>
 </head>
 
